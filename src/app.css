@@ -1,0 +1,36 @@
+@import 'tailwindcss';
+
+:root {
+	color-scheme: dark;
+
+	/* Default accent: teal (hue 175) — overridden at runtime by color picker */
+	--color-violet-600: oklch(0.55 0.15 175);
+	--color-violet-500: oklch(0.62 0.14 175);
+	--color-violet-400: oklch(0.70 0.12 175);
+}
+
+:root.light {
+	color-scheme: light;
+
+	/* Remap neutral palette to solarized-light-inspired values */
+	--color-neutral-950: #fdf6e3;
+	--color-neutral-900: #eee8d5;
+	--color-neutral-800: #ddd6c1;
+	--color-neutral-700: #d3cbb8;
+	--color-neutral-600: #93a1a1;
+	--color-neutral-500: #839496;
+	--color-neutral-400: #657b83;
+	--color-neutral-300: #586e75;
+	--color-neutral-200: #073642;
+	--color-neutral-100: #002b36;
+	--color-neutral-50: #002b36;
+
+	/* Accent adjusted for light bg — also overridden at runtime */
+	--color-violet-600: oklch(0.50 0.15 175);
+	--color-violet-500: oklch(0.55 0.14 175);
+
+	/* Red adjusted for light bg */
+	--color-red-900: #fce8e8;
+	--color-red-400: #dc322f;
+	--color-red-200: #cb4b16;
+}
